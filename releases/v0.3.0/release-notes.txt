@@ -1,0 +1,23 @@
+SkyOS v0.3.0
+
+Initial public SkyOS release.
+
+Highlights:
+- Central server and touchscreen floor terminals
+- Deployment isolation for multiple independent bases
+- Local Player Detector admin-presence sessions
+- Guided one-file installer
+- Safe in-place updates with configuration preservation
+- /help command system
+- Friendly base/site/device naming
+- Offline installation
+- Public update-channel support
+- Phase 3 stationary survey foundation
+
+Security note:
+Deployment IDs provide routing isolation, not authentication.
+Privileged remote control remains disabled until authenticated messaging,
+replay protection, and authorization are implemented.
+
+Known limitation:
+Phase 3 survey/Geo Scanner functionality remains under active validation.

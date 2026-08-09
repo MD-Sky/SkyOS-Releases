@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "product": "SkyOS",
+  "version": "0.3.0",
+  "installerUrl": "https://raw.githubusercontent.com/MD-Sky/SkyOS-Releases/main/releases/v0.3.0/skybase_installer.lua",
+  "installerBytes": 233879,
+  "installerSha256": "c87183dea3616e8bb23cfdcabfe46f4137c6379834b3b23879451d2fff3d6c75",
+  "protocolVersion": 2,
+  "configSchema": 2,
+  "releaseNotesUrl": "https://raw.githubusercontent.com/MD-Sky/SkyOS-Releases/main/releases/v0.3.0/release-notes.txt"
+}
